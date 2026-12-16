@@ -1,0 +1,45 @@
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Pretrained weights (large, downloaded again with a script) ---
+models/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+
+# --- Large files ---
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Gradio temp files ---
+.gradio/
+flagged/
+
+# --- Editor / OS files ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Secrets ---
+.env

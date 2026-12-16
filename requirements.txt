@@ -1,0 +1,37 @@
+# Heritage Style Transfer - Python 3.12
+# Install inside the venv with:
+#   python -m pip install -r requirements.txt
+# torch/torchvision come from the PyTorch server (CUDA 12.8 build), not the normal PyPI.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Deep learning (GPU build)
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# Images and video
+# 4.x on purpose: OpenCV 5 can no longer load the Caffe colorization model
+opencv-python==4.14.0.94
+pillow==13.0.0
+numpy==2.5.4
+
+# Colorization of old photos (DDColor ONNX model, runs on the CPU)
+onnxruntime==1.32.0
+
+# YOLO segmentation (region-aware style transfer)
+ultralytics==8.4.220
+
+# Evaluation metrics (SSIM, LPIPS)
+scikit-image==0.26.0
+lpips==0.1.4
+
+# Plots for the slides
+matplotlib==3.11.2
+
+# Demo UI
+gradio==6.32.0
+
+# Virtual camera for Zoom/Meet (needs OBS Studio installed)
+pyvirtualcam==0.15.0
+
+# Run Jupyter notebooks (notebooks/) with this venv inside VS Code
+ipykernel==7.4.0
